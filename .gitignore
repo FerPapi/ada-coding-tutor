@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Student data (optional - comment out if you want to track your own progress in git)
+student/workspace/**/*.py
+student/workspace/**/*.txt
+student/workspace/**/*.csv
+student/workspace/data/
+
+# Keep structure but ignore content
+!student/workspace/.gitkeep
+!student/workspace/exercises/.gitkeep
+!student/workspace/data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

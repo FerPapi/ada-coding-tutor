@@ -1,0 +1,31 @@
+#!/bin/bash
+# Helper script to run Python code and capture output
+
+if [ $# -eq 0 ]; then
+    echo "Usage: ./run <script.py>"
+    echo "Example: ./run exercise1.py"
+    exit 1
+fi
+
+SCRIPT=$1
+
+if [ ! -f "$SCRIPT" ]; then
+    echo "Error: File '$SCRIPT' not found"
+    exit 1
+fi
+
+# Generate output filename
+OUT="${SCRIPT%.py}_out.txt"
+
+echo "Running $SCRIPT..."
+echo "Output will be saved to $OUT"
+echo
+echo "--- Start of output ---"
+
+# Run the script, capture output to both terminal and file
+python3 "$SCRIPT" 2>&1 | tee "$OUT"
+
+echo "--- End of output ---"
+echo
+echo "Output saved to $OUT"
+echo "Ada can read this file when you ask for help!"

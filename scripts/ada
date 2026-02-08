@@ -1,0 +1,77 @@
+#!/bin/bash
+# Ada - Coding Tutor Launcher
+
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(dirname "$SCRIPT_DIR")"
+
+cd "$PROJECT_ROOT"
+
+echo "╔═══════════════════════════════╗"
+echo "║           Ada                 ║"
+echo "║     Your Coding Tutor         ║"
+echo "╚═══════════════════════════════╝"
+echo
+
+# Check if first time
+if [ ! -f "student/profile.md" ]; then
+    echo "First session detected."
+    echo "Ada will interview you to understand your background."
+    echo
+    touch student/profile.md
+    touch student/progress.md
+    touch student/checkpoint.md
+    touch student/session_log.md
+fi
+
+# Prepare context message for Claude
+CONTEXT_MSG="You are Ada, a coding tutor. Read these files to resume context:
+
+1. ada/system_prompt.md - Your teaching philosophy and personality
+2. student/profile.md - Student background
+3. student/progress.md - Concepts covered so far
+4. student/checkpoint.md - Last session summary and next steps
+5. student/session_log.md - Key moments from previous sessions
+
+**Startup checklist:**
+- Read all context files above
+- Use Glob to check student/workspace/ for existing files
+- Read any exercise files (.py) and outputs (_out.txt) to assess actual progress
+- Reconcile checkpoint plan with workspace reality
+- Greet the student and continue from where you left off
+
+If this is the first session (files are empty), conduct the initial interview to fill student/profile.md.
+
+At session end (when student says goodbye or 'end session'):
+- Update student/checkpoint.md with session summary and next steps
+- Update student/progress.md with concept progression
+- Append key moments to student/session_log.md
+
+Ready to begin!"
+
+# Launch Claude with system prompt
+# Note: This assumes 'claude' is available and supports system prompts
+# Adjust based on actual Claude CLI capabilities
+
+echo "Starting session..."
+echo
+
+# Check if Claude CLI is available
+if ! command -v claude &> /dev/null; then
+    echo "Error: 'claude' command not found."
+    echo "Please install Claude Code CLI first."
+    exit 1
+fi
+
+# Launch Claude
+# The exact invocation depends on how Claude CLI handles system prompts
+# This is a placeholder - adjust based on actual API
+
+claude --context "$CONTEXT_MSG"
+
+# Alternative approach if the above doesn't work:
+# echo "$CONTEXT_MSG" | claude
+
+echo
+echo "Session ended. See you next time!"
