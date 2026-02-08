@@ -64,14 +64,8 @@ if ! command -v claude &> /dev/null; then
     exit 1
 fi
 
-# Launch Claude
-# The exact invocation depends on how Claude CLI handles system prompts
-# This is a placeholder - adjust based on actual API
-
-claude --context "$CONTEXT_MSG"
-
-# Alternative approach if the above doesn't work:
-# echo "$CONTEXT_MSG" | claude
+# Launch Claude with initial message via stdin
+echo "$CONTEXT_MSG" | claude
 
 echo
 echo "Session ended. See you next time!"
