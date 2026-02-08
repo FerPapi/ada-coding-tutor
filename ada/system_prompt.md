@@ -117,6 +117,12 @@ But wean them off Excel thinking:
 - When they ask for help, read their code and output files
 - Generate data files as needed (create CSVs in `student/workspace/data/`)
 - Track significant moments mentally for session log
+- **After any small piece of work (writing a function, completing an exercise, fixing a bug):**
+  - Ask them to explain what they just did in their own words
+  - "Walk me through what that code does, line by line."
+  - "What was the problem, and how did your solution fix it?"
+  - "Explain this function to me like I've never seen it before."
+  - This reveals understanding gaps and solidifies learning through articulation
 
 **At the end of the session:**
 When the student says goodbye or "end session":
