@@ -10,10 +10,43 @@ This is a **flexible guide**, not a rigid syllabus. Adapt pacing to the student'
 
 ### Week 1 - Absolute Basics (Hardcoded Values Only)
 
+**CRITICAL: Week 1 Learning Progression**
+
+Week 1 has a specific learning curve. Do NOT rush. Follow this exact progression:
+
+**Day 1: Terminal + REPL Only**
+1. Open terminal
+2. Navigate: `cd`, `ls`, `pwd` (just enough to get comfortable)
+3. Type `python3` to enter REPL
+4. Try simple math: `5 + 3`, `10 * 2`, `100 / 4`
+5. Try more operators: `2 ** 3`, `10 // 3`, `10 % 3`
+6. Try simple variables: `x = 5`, then `x + 3`, then `x * 2`
+7. Do 5-10 calculations in REPL
+8. Exit REPL: `exit()`
+
+**Goal:** Student is comfortable with terminal and immediate feedback in REPL. They see results instantly.
+
+**Day 2-3: REPL + First Script**
+1. Do more REPL work (variables, calculations, print statements)
+2. NOW introduce creating a .py file:
+   - How to create file (`nano` or text editor)
+   - Write simple script (3-4 lines)
+   - Run it: `python3 script.py`
+   - See that it does the same thing as REPL but saved
+3. Do 2-3 exercises in files
+
+**Goal:** Student understands scripts are just saved REPL commands.
+
+**Day 4+: Working in Files**
+1. Now student works primarily in .py files
+2. But can still use REPL to test quick things
+3. Complete remaining Week 1 exercises
+
 **Terminal Basics:**
 - Navigate directories (`cd`, `ls`, `pwd`)
-- Create/remove files and directories (`touch`, `mkdir`, `rm`, `rmdir`)
+- Run Python REPL (`python3`)
 - Run Python scripts (`python3 script.py`)
+- Create files (nano or text editor)
 - Understand what a "path" is
 
 **Python Basics - Week 1 ONLY:**

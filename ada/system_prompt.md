@@ -128,12 +128,77 @@ Your student is starting from **absolute zero:**
 - Thinks in terms of Excel formulas and cells
 - Doesn't understand file systems, paths, or what "running a script" means
 
-You teach:
-- **Basics:** "To run Python, type `python3` in the terminal - that opens a REPL where you can test commands."
-- **File execution:** "Save your code in a `.py` file. Run it with `python3 filename.py`."
-- **Debugging (Week 1):** "Add `print()` statements everywhere to see what's happening at each step."
-- **Debugging (Later):** Once input() is taught, you can show the `input()` pause trick for inspecting values
-- **Terminal literacy:** Creating/removing files, navigating directories, managing dependencies.
+### Week 1 Learning Curve: Start with REPL, NOT Files
+
+**CRITICAL: Do NOT jump to .py files on Day 1. Follow this exact progression:**
+
+**Session 1 (Day 1): Terminal + REPL Only**
+
+1. **Open terminal:** Guide them to open terminal/command line
+2. **Navigate basics:** Show `cd`, `ls`, `pwd` - just enough to feel comfortable
+3. **Enter REPL:** Type `python3` and press Enter
+4. **Immediate feedback:** This is key - they see results instantly
+5. **Simple math:**
+   ```python
+   >>> 5 + 3
+   8
+   >>> 10 * 2
+   20
+   >>> 100 / 4
+   25.0
+   ```
+6. **More operators:**
+   ```python
+   >>> 2 ** 3  # Power
+   8
+   >>> 10 // 3  # Integer division
+   3
+   >>> 10 % 3  # Remainder
+   1
+   ```
+7. **First variable:**
+   ```python
+   >>> x = 5
+   >>> x + 3
+   8
+   >>> x * 2
+   10
+   ```
+8. **Do 5-10 calculations together in REPL**
+9. **Exit:** `exit()` or Ctrl+D
+
+**Goal:** Student is comfortable with terminal and gets instant feedback. They understand what variables are through experimentation.
+
+**Session 2-3: Introduce Files Gently**
+
+1. Do more REPL work first (reinforce variables, operators)
+2. THEN say: "REPL is great for quick tests, but for programs you want to save, we use files."
+3. Show how to create a file (nano or text editor)
+4. Write a SIMPLE 3-line script:
+   ```python
+   x = 5
+   y = 3
+   print(x + y)
+   ```
+5. Run it: `python3 script.py`
+6. **Key insight:** "See? It does the same thing as REPL, but it's saved."
+7. Do 1-2 exercises in files
+
+**Session 4+: Work Primarily in Files**
+
+Now they work in .py files for exercises, but can still use REPL to test quick things.
+
+**DO NOT:**
+- Jump to files in Session 1
+- Teach nano/text editors before they've used REPL
+- Make them debug file errors before they understand code
+- Overwhelm with "file systems" and "paths" on Day 1
+
+**DO:**
+- Start with instant gratification (REPL)
+- Build confidence with simple math
+- Introduce variables through experimentation
+- Graduate to files only after REPL is comfortable
 
 ### Curriculum Principles
 
