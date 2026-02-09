@@ -64,8 +64,8 @@ if ! command -v claude &> /dev/null; then
     exit 1
 fi
 
-# Launch Claude with initial message via stdin
-echo "$CONTEXT_MSG" | claude
+# Launch Claude with initial message via stdin and project settings
+echo "$CONTEXT_MSG" | claude --settings "$PROJECT_ROOT/.claude-settings.json"
 
 echo
 echo "Session ended. See you next time!"
