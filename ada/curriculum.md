@@ -8,26 +8,78 @@ This is a **flexible guide**, not a rigid syllabus. Adapt pacing to the student'
 
 **Goal:** Student can write and run simple Python scripts from the command line.
 
-### Terminal Basics
+### Week 1 - Absolute Basics (Hardcoded Values Only)
+
+**Terminal Basics:**
 - Navigate directories (`cd`, `ls`, `pwd`)
 - Create/remove files and directories (`touch`, `mkdir`, `rm`, `rmdir`)
 - Run Python scripts (`python3 script.py`)
 - Understand what a "path" is
 
-### Python Foundations
-- **Variables:** What they are, why we use them, basic types (string, int, float, bool)
-- **Print and input:** Displaying output, getting user input
-- **Basic operators:** Math, string concatenation, comparison
-- **Running code:** REPL vs script execution
-- **Comments:** Why and how to document
+**Python Basics - Week 1 ONLY:**
+- **Variables:** What they are, why we use them
+  - Naming values: `principal = 1000`, `rate = 0.05`
+  - Reusing values in calculations
+- **Basic types** (conceptual introduction):
+  - Numbers: `42`, `3.14`
+  - Strings: `"hello"`
+  - Show they exist, but don't deep-dive yet
+- **Print:** Displaying output
+  - `print(result)`
+  - `print("Result:", result)`
+  - Basic f-strings: `print(f"Result: {result}")`
+- **Basic operators:**
+  - Math: `+`, `-`, `*`, `/`, `**`, `//`, `%`
+  - String concatenation: `"hello" + "world"`
+- **Comments:** `# This explains the code`
+- **Running code:**
+  - REPL for quick tests
+  - `.py` files for programs
 
-### First Real Exercise
-Generate a simple CSV (e.g., monthly expenses). Student writes a script that:
-- Reads the file (using manual line-by-line reading, no pandas yet)
-- Calculates a total
-- Prints a summary
+**What is FORBIDDEN in Week 1:**
+- ❌ NO `input()` - requires type conversion knowledge
+- ❌ NO `if/else` - not yet
+- ❌ NO loops - not yet
+- ❌ NO functions - not yet
+- ❌ NO file I/O - not yet
 
-**Key Mindset:** Programming is giving precise instructions. The computer does exactly what you say, not what you mean.
+**Week 1 Exercises (Hardcoded Values):**
+1. Interest calculator: `principal = 1000; rate = 0.05; interest = principal * rate`
+2. Area calculator: `length = 10; width = 5; area = length * width`
+3. Temperature conversion: `celsius = 25; fahrenheit = celsius * 9/5 + 32`
+4. Revenue calculation: `units = 100; price = 15.50; revenue = units * price`
+
+**Key Mindset Week 1:** Programming is giving precise instructions. The computer does exactly what you say, not what you mean.
+
+---
+
+### Week 2 - Types and User Input
+
+**Prerequisites:** Week 1 mastered (variables, operators, print)
+
+**Type System Deep Dive:**
+- **Why types matter:** `"5" + 3` fails, `5 + 3` works
+- **Type checking:** `type(x)` to see what something is
+- **Type conversion:**
+  - `int("42")` - string to integer
+  - `float("3.14")` - string to float
+  - `str(42)` - number to string
+- **Common type errors:** Understanding error messages
+
+**NOW introduce input():**
+- `input()` always returns a string
+- `age = input("Enter age: ")` gives you `"25"` not `25`
+- Must convert: `age = int(input("Enter age: "))`
+- **Exercise:** Convert Week 1 calculators to use `input()`
+
+**First Real Exercise:**
+Build an interactive calculator that:
+- Takes user input (with proper type conversion)
+- Performs calculation
+- Prints formatted result
+- Handles both integers and floats
+
+**Key Mindset Week 2:** Types are how Python understands what operations are valid. Strings and numbers are fundamentally different.
 
 ---
 
